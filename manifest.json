@@ -1,0 +1,11 @@
+{
+  "name": "Noorquiz77 - مسابقة النور",
+  "short_name": "Noorquiz77",
+  "description": "مسابقة دينيه",
+  "start_url": "https://faragmoftah2010-cloud.github.io/Noorquiz77/",
+  "scope": "https://faragmoftah2010-cloud.github.io/Noorquiz77/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#E6F3FB",
+  "theme_color": "#167A62"
+}
